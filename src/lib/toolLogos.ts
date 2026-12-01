@@ -32,6 +32,7 @@ export const TOOL_LOGOS: Record<string, string> = {
   Zod: '/logos/zod.svg',
   'Meta Ads': '/logos/meta.svg',
   'Apple Ads': '/logos/appleads.svg',
+  'Google Ads': '/logos/google.svg',
   'Google Tag Manager': '/logos/googletagmanager.svg',
   HubSpot: '/logos/hubspot.svg',
 };
