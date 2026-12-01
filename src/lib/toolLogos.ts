@@ -31,9 +31,17 @@ export const TOOL_LOGOS: Record<string, string> = {
   ElevenLabs: '/logos/elevenlabs.svg',
   Zod: '/logos/zod.svg',
   'Meta Ads': '/logos/meta.svg',
+  'Apple Ads': '/logos/appleads.svg',
   'Google Tag Manager': '/logos/googletagmanager.svg',
   HubSpot: '/logos/hubspot.svg',
 };
 
 /** Logos that render as solid black on a transparent background — invisible on dark tiles unless inverted. */
-export const MONO_DARK_LOGOS = new Set(['OpenAI', 'OpenAI API', 'Next.js', 'ElevenLabs', 'Payload']);
+export const MONO_DARK_LOGOS = new Set([
+  'OpenAI',
+  'OpenAI API',
+  'Next.js',
+  'ElevenLabs',
+  'Payload',
+  'Apple Ads',
+]);
