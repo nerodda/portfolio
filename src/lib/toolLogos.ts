@@ -35,6 +35,7 @@ export const TOOL_LOGOS: Record<string, string> = {
   'Google Ads': '/logos/google.svg',
   'Google Tag Manager': '/logos/googletagmanager.svg',
   HubSpot: '/logos/hubspot.svg',
+  Vercel: '/logos/vercel.svg',
 };
 
 /** Logos that render as solid black on a transparent background — invisible on dark tiles unless inverted. */
@@ -45,4 +46,5 @@ export const MONO_DARK_LOGOS = new Set([
   'ElevenLabs',
   'Payload',
   'Apple Ads',
+  'Vercel',
 ]);
