@@ -11,6 +11,6 @@ flow: [Photo, Recognition, Wardrobe memory, Recommendation]
 feedback: true
 order: 2
 links:
-  live: https://www.aires.style/
+  live: https://ai-stylist-coral.vercel.app/
   repo: https://github.com/nerodda/ai-stylist
 ---
