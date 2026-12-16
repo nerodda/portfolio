@@ -28,7 +28,7 @@ topics:
 feedback: false
 order: 10
 lede:
-  - "We rebuilt our US B2B website in-house with AI in under two months, replacing WordPress and an external agency with a code-first site and no standard CMS."
+  - "We rebuilt our [B2B website](https://indeedflex.com/employers/) for the UK and US in-house with AI in under two months, replacing WordPress and an external agency with a code-first site and no standard CMS."
   - "The decision was not about chasing a newer stack. A traditional CMS slowed down every campaign, broke lead-form connections, and sent simple updates into an agency queue. Rebuilding with AI changed the economics of owning a B2B website."
 ---
 
@@ -37,8 +37,8 @@ lede:
 <div class="sec-head"><span class="num">01</span><h2>At a glance</h2></div>
 <div class="body">
 <dl class="facts">
-<div><dt>Role</dt><dd>AI Martech Manager. Owned the architecture direction, SEO and tracking requirements, and worked directly with design and marketing to ship the site in-house.</dd></div>
-<div><dt>Scope</dt><dd>A full B2B website redesign for the US market, launched on the main domain path without disturbing existing consumer pages or domain authority.</dd></div>
+<div><dt>Role</dt><dd>AI Martech Manager. Owned the architecture direction, SEO and tracking requirements, and worked directly with <a href="https://alfredmills.com/">design</a> and marketing to ship the site in-house.</dd></div>
+<div><dt>Scope</dt><dd>A full B2B website redesign for the UK and US markets, launched on the main domain path without disturbing existing consumer pages or domain authority.</dd></div>
 <div><dt>Timeframe</dt><dd>Under two months from kickoff to production launch, with a second regional site spun up from the same codebase straight after.</dd></div>
 <div><dt>Shift</dt><dd>Moved off WordPress and an external agency onto AI web development in code, with no standard CMS layer in between.</dd></div>
 <div><dt>Results</dt><dd>Clear ROI improvements across build cost, campaign launch speed, maintenance overhead, and multi-region reuse.</dd></div>
@@ -60,10 +60,6 @@ lede:
 <li><div>
 <h3>A CMS adds friction once the team builds with AI</h3>
 <p>Traditional CMS platforms and common WordPress alternatives exist so non-technical teams can click through templates without touching code. Once marketers and designers can build directly with AI against shared brand rules, the CMS stops removing friction and starts adding it: rigid page builders, plugin bloat, and fragile third-party connectors that break right when you need them.</p>
-</div></li>
-<li><div>
-<h3>Legacy organic traffic was not creating new demand</h3>
-<p>Most organic search clicks to the old B2B pages came from people already searching the brand name or trying to log in, while high-intent non-brand searches and demo pages barely converted. Dropping a fresh theme onto WordPress would not fix conversion journeys or prepare the site for AI answer engines.</p>
 </div></li>
 <li><div>
 <h3>Early prototypes proved the economics</h3>
@@ -160,7 +156,7 @@ lede:
 <p class="big">ROI improvements showed up in cost, speed, and what the site unlocked next.</p>
 <div class="metrics">
 <div class="metric"><span class="fig">ROI</span><span class="cap">stronger marketing ROI by replacing agency redesign retainers with in-house AI delivery</span></div>
-<div class="metric"><span class="fig">&lt; 2 mo</span><span class="cap">from kickoff to a full US B2B website rebuild live in production</span></div>
+<div class="metric"><span class="fig">&lt; 2 mo</span><span class="cap">from kickoff to a full UK and US B2B website rebuild live in production</span></div>
 <div class="metric"><span class="fig">0 CMS</span><span class="cap">no WordPress plugins, template lock-in, or agency queue between brief and launch</span></div>
 <div class="metric"><span class="fig">2 markets</span><span class="cap">one codebase reused directly to adapt the site for a second region</span></div>
 </div>
