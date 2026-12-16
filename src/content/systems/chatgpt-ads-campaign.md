@@ -157,6 +157,7 @@ lede:
 <div class="body">
 <p class="big">ROI improvements came from meeting high-intent buyers earlier and measuring what converts.</p>
 <div class="metrics">
+<div class="metric"><span class="fig">$1.50</span><span class="cap">cost per click on the B2B ChatGPT ads campaign</span></div>
 <div class="metric"><span class="fig">ROI</span><span class="cap">stronger paid-media ROI by capturing high-intent B2B demand outside crowded search auctions</span></div>
 <div class="metric"><span class="fig">1 goal</span><span class="cap">campaign optimizes directly on qualified demo leads, not impressions or clicks</span></div>
 <div class="metric"><span class="fig">Early</span><span class="cap">first-wave B2B presence in ChatGPT advertising while competition is still forming</span></div>
