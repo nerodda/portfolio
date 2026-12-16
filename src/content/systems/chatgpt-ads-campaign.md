@@ -5,8 +5,8 @@ status: live
 year: December 2026
 tier: featured
 summary: B2B ChatGPT advertising campaign in OpenAI Ads Manager, built for conversational intent.
-seoTitle: "ChatGPT Ads Case Study: B2B OpenAI Advertising | Olga Neroda"
-seoDescription: "Why we launched a B2B ChatGPT ads campaign in OpenAI Ads Manager, how conversational intent beats crowded search auctions, and the ROI gains."
+seoTitle: "How to Advertise on ChatGPT: A B2B Ads Case Study | Olga Neroda"
+seoDescription: "How to advertise on ChatGPT, from a live B2B campaign in OpenAI Ads Manager: context hints, conversion tracking, launch checks and what drove ROI."
 outcome: Stronger paid-media ROI by reaching B2B buyers directly inside ChatGPT.
 stack: [OpenAI, Cursor, Google Tag Manager, HubSpot, Semrush]
 categories: [Marketing, AI]
@@ -29,7 +29,7 @@ topics:
 feedback: false
 order: 11
 lede:
-  - "We launched a B2B ChatGPT ads campaign in OpenAI Ads Manager right alongside our [newly rebuilt employer website](/systems/ai-website-rebuild/), placing our offer inside the AI conversations where buyers already evaluate solutions."
+  - "You can advertise on ChatGPT through OpenAI Ads Manager. We launched a B2B ChatGPT ads campaign there right alongside our [newly rebuilt employer website](/systems/ai-website-rebuild/), placing our offer inside the AI conversations where buyers already evaluate solutions."
   - "The goal was to capture the right intent at the research stage, not to chase a novelty channel. Employers now research workforce options in ChatGPT before they ever reach a vendor, while traditional B2B search is crowded, costly, and full of non-buyer clicks. Showing up inside those research conversations put us in front of buyers while they were still weighing solutions, judged strictly on qualified demo leads and ROI."
 ---
 
@@ -50,7 +50,38 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">02</span><h2>Why advertise on ChatGPT</h2></div>
+<div class="sec-head"><span class="num">02</span><h2>How to advertise on ChatGPT</h2></div>
+<div class="body">
+<p class="big">Five steps, in the order we ran them. New channel, same discipline.</p>
+<ol class="stack">
+<li><div>
+<h3>Get the landing page ready first</h3>
+<p>Sending paid AI traffic to a slow legacy page wastes the budget. We launched right after our <a href="/systems/ai-website-rebuild/">AI website rebuild</a>, so visitors from ChatGPT landed on fast pages with clear conversion paths and clean CRM attribution.</p>
+</div></li>
+<li><div>
+<h3>Set up OpenAI Ads Manager and verify your domain</h3>
+<p>Campaigns run in OpenAI Ads Manager. Domain verification and clean crawler access to the landing pages came before anything else.</p>
+</div></li>
+<li><div>
+<h3>Write context hints for buyer scenarios, not keyword lists</h3>
+<p>Ads in ChatGPT match against plain-language context hints describing who the offer helps and what problem it solves. Ours are written from the employer&rsquo;s point of view: covering last-minute shift gaps, consolidating multiple staffing vendors, and keeping compliance clean. Framing around the problem keeps ads out of jobseeker chats.</p>
+</div></li>
+<li><div>
+<h3>Track a real business action from day one</h3>
+<p>Just like our <a href="/systems/meta-ads-agent/">Meta</a> and <a href="/systems/google-ads-agent/">Google Ads</a> setups, an ad algorithm only improves when it learns from real conversions. We tied OpenAI conversion tracking directly to verified demo form submissions, gated properly behind cookie consent rules, so spend optimizes for pipeline rather than cheap clicks.</p>
+</div></li>
+<li><div>
+<h3>Confirm events are live before scaling spend</h3>
+<p>We confirmed the lead event end to end before raising the budget. On an emerging AI advertising platform, clean measurement is what separates a repeatable channel from a one-off experiment.</p>
+</div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap grid">
+<div class="sec-head"><span class="num">03</span><h2>Why advertise on ChatGPT</h2></div>
 <div class="body">
 <p class="big">Buyers are forming their shortlist inside AI conversations before they ever hit Google.</p>
 <ol class="stack">
@@ -66,10 +97,6 @@ lede:
 <h3>Conversational intent beats blunt keywords</h3>
 <p>Ads in ChatGPT match against plain-language context hints describing who the offer helps and what problem it solves, which keeps spend focused on real employer conversations.</p>
 </div></li>
-<li><div>
-<h3>The new website made the channel worth testing</h3>
-<p>Sending paid AI traffic to a slow legacy page wastes the budget. Launching ChatGPT advertising right after our <a href="/systems/ai-website-rebuild/">AI website rebuild</a> meant fast load times, clear conversion paths, and clean CRM attribution from the very first day.</p>
-</div></li>
 </ol>
 </div>
 </div>
@@ -77,7 +104,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">03</span><h2>Why the funnel works differently</h2></div>
+<div class="sec-head"><span class="num">04</span><h2>Why the funnel works differently</h2></div>
 <div class="body">
 <figure>
 <p class="scroll-hint">Scroll to see the full diagram</p>
@@ -120,29 +147,6 @@ lede:
 </div>
 <figcaption>A new ad platform only improves ROI when real lead signals close the loop back to delivery.</figcaption>
 </figure>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap grid">
-<div class="sec-head"><span class="num">04</span><h2>What mattered before scaling spend</h2></div>
-<div class="body">
-<p class="big">New channel, same discipline.</p>
-<ol class="stack">
-<li><div>
-<h3>Write for buyer scenarios, not keyword lists</h3>
-<p>In ChatGPT Ads Manager, context hints work best when written in plain language from the employer&rsquo;s point of view: covering last-minute shift gaps, consolidating multiple staffing vendors, and keeping compliance clean. Framing around the problem keeps ads out of jobseeker chats.</p>
-</div></li>
-<li><div>
-<h3>Optimize on real business actions from day one</h3>
-<p>Just like our <a href="/systems/meta-ads-agent/">Meta</a> and <a href="/systems/google-ads-agent/">Google Ads</a> setups, an ad algorithm only improves when it learns from real conversions. We tied OpenAI conversion tracking directly to verified demo form submissions, gated properly behind cookie consent rules, so spend optimizes for pipeline rather than cheap clicks.</p>
-</div></li>
-<li><div>
-<h3>Clear the trust checks before launch</h3>
-<p>Domain verification, clean crawler access, and live event confirmation came before scaling budget. On an emerging AI advertising platform, clean measurement is what separates a repeatable channel from a one-off experiment.</p>
-</div></li>
-</ol>
 </div>
 </div>
 </section>

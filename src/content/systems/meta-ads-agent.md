@@ -1,18 +1,19 @@
 ---
-name: Agent-run Meta campaigns
+name: Meta Ads MCP agent
 context: production
 status: prototype
 year: September 2026
 tier: featured
-summary: Meta ads automation with an AI agent, through Meta's official ads MCP server.
-seoTitle: "Meta Ads Automation with an AI Agent and MCP | Olga Neroda"
-seoDescription: "Meta ads automation with an AI agent through Meta's official ads MCP server, from account setup and creative building to analytics and A/B testing."
+summary: B2B Meta ads run by an AI agent through Meta's official ads MCP server.
+seoTitle: "Meta Ads MCP: Setup and a Real B2B Campaign | Olga Neroda"
+seoDescription: "How to connect Meta's ads MCP server to an AI agent, what it can read and change, and what a real B2B campaign run through it taught us about leads."
 outcome: From Meta account setup and creative building to campaign analytics and A/B testing
 ogImage: /images/og/meta-ads-agent.png
 stack: [Model Context Protocol, Cursor, Meta Ads, Google Tag Manager, HubSpot, Apollo]
 categories: [Marketing, AI]
 flow: [Brief in the Second Brain, Agent in Cursor, Meta ads MCP server, Tracked landing page, Cited performance, Learnings start the next brief]
 topics:
+  - Meta ads MCP
   - Meta ads automation
   - Meta ads MCP server
   - Automated Meta campaigns
@@ -26,7 +27,7 @@ topics:
 feedback: false
 order: 10
 lede:
-  - "Meta now lets an AI agent work directly inside an ad account, through the Meta ads MCP server. We set one up to automate our B2B Meta ads. The agent works from Cursor and can read and change our campaigns. B2B campaigns get their own ad account, and visits and form fills on the landing page reach Meta intact."
+  - "Meta has an official ads MCP server, which lets an AI agent work directly inside an ad account. We connected one to automate our B2B Meta ads. The agent works from Cursor and can read and change our campaigns. B2B campaigns get their own ad account, and visits and form fills on the landing page reach Meta intact."
   - "Most of the work was not the agent. It was the tracking underneath it. An agent optimizes on whatever the tracking reports. If the tracking is broken, it makes wrong decisions faster."
   - "Every campaign also gets its own folder in our [Second Brain](/systems/second-brain/), with one file per stage from brief to learnings. The next brief starts from the last campaign's learnings, so each run picks up where the previous one ended."
 ---
@@ -47,9 +48,36 @@ lede:
 </div>
 </section>
 
+<section id="connect">
+<div class="wrap grid">
+<div class="sec-head"><span class="num">02</span><h2>How to connect the Meta ads MCP server</h2></div>
+<div class="body">
+<p class="big">Four checks before an agent touches a live budget.</p>
+<ol class="stack">
+<li><div>
+<h3>Check your business portfolio has it</h3>
+<p>Meta rolled the ads MCP integration out account by account. Confirm it is enabled on your business portfolio before planning around it.</p>
+</div></li>
+<li><div>
+<h3>Claude and ChatGPT: connect directly</h3>
+<p>Meta supports Claude and ChatGPT out of the box, so neither needs a developer app of your own. The extra setup below is only for Cursor.</p>
+</div></li>
+<li><div>
+<h3>Cursor: bring your own developer app</h3>
+<p>Cursor is not supported out of the box. I registered as a Meta developer, created an app, added the ads MCP use case and allowed Cursor&rsquo;s web callback. No custom integration code beyond that.</p>
+</div></li>
+<li><div>
+<h3>Review what the agent is allowed to do</h3>
+<p>Business Suite sets seven action types per ad account, and Meta allowed all seven by default on our new account. Decide which ones the agent should have before it sees a budget. Then fix the tracking: an agent optimizes on whatever the pixel reports.</p>
+</div></li>
+</ol>
+</div>
+</div>
+</section>
+
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">02</span><h2>What was built</h2></div>
+<div class="sec-head"><span class="num">03</span><h2>What was built</h2></div>
 <div class="body">
 <p class="big">Three pieces, built in this order.</p>
 <p><strong>Access.</strong> An agent in Cursor, connected directly to our Facebook and Instagram ads through the official Meta ads MCP server. It can list accounts and read campaigns, audiences and pixel data. It can also create and edit campaigns, ad sets and ads when a person asks it to.</p>
@@ -61,7 +89,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">03</span><h2>How it works</h2></div>
+<div class="sec-head"><span class="num">04</span><h2>How it works</h2></div>
 <div class="body">
 <figure>
 <p class="scroll-hint">Scroll to see the full diagram</p>
@@ -130,7 +158,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">04</span><h2>Where the campaign lives</h2></div>
+<div class="sec-head"><span class="num">05</span><h2>Where the campaign lives</h2></div>
 <div class="body">
 <p class="big">Campaign work needed one place to live.</p>
 <p>It used to sit in loose exports and slide decks. What one campaign learned never made it into the next. So we set up a space for campaigns in the <a href="/systems/second-brain/">Second Brain</a>, with its own rules.</p>
@@ -249,7 +277,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">05</span><h2>The first campaign</h2></div>
+<div class="sec-head"><span class="num">06</span><h2>The first campaign</h2></div>
 <div class="body">
 <p class="big">The first campaign has launched.</p>
 <ol class="stack">
@@ -282,7 +310,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">06</span><h2>What we tested</h2></div>
+<div class="sec-head"><span class="num">07</span><h2>What we tested</h2></div>
 <div class="body">
 <ol class="stack">
 <li><div>
@@ -308,7 +336,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">07</span><h2>Landing page vs instant form</h2></div>
+<div class="sec-head"><span class="num">08</span><h2>Landing page vs instant form</h2></div>
 <div class="body">
 <p class="big">The ads worked. The ask didn&rsquo;t, in two opposite ways.</p>
 <p>The same ads ran through two journeys. One sent people to the landing page. The other kept them inside Meta with an instant form. Both failed at first, for opposite reasons.</p>
@@ -408,17 +436,13 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">08</span><h2>How it came together</h2></div>
+<div class="sec-head"><span class="num">09</span><h2>How it came together</h2></div>
 <div class="body">
 <p>The work, step by step.</p>
 <ol class="stack">
 <li><div>
-<h3>Connected Cursor to the Meta ads MCP server</h3>
-<p>First I checked that the business portfolio had the ads MCP integration at all. Meta was rolling it out account by account. It works out of the box with Claude and ChatGPT, but not Cursor. So I registered as a Meta developer, created the app, added the ads MCP use case and allowed Cursor&rsquo;s web callback.</p>
-</div></li>
-<li><div>
-<h3>Stood up the new ad account</h3>
-<p>I created the account in the business portfolio and confirmed the agent could see it. Meta allowed all seven action types by default. Anyone about to hand an agent a live budget should check this first.</p>
+<h3>Connected Cursor and stood up the ad account</h3>
+<p>I connected Cursor to the Meta ads MCP server as described in <a href="#connect">the setup section</a>, created the B2B ad account in the business portfolio, and confirmed the agent could see it.</p>
 </div></li>
 <li><div>
 <h3>Audited the pixel</h3>
@@ -451,7 +475,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">09</span><h2>Where it stands</h2></div>
+<div class="sec-head"><span class="num">10</span><h2>Where it stands</h2></div>
 <div class="body">
 <div class="metrics">
 <div class="metric"><span class="fig">3 days</span><span class="cap">from no agent access to a B2B landing page tracked end to end</span></div>

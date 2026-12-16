@@ -1,12 +1,12 @@
 ---
-name: Agent-run Google Ads
+name: Google Ads MCP agent
 context: production
 status: live
 year: December 2026
 tier: featured
-summary: Google Ads run from Cursor as a weekly B2B Search ops loop.
-seoTitle: "Google Ads Automation with Cursor and MCP | Olga Neroda"
-seoDescription: "How Cursor runs our B2B Google Ads Search work day to day: pull performance, propose changes, apply what is approved, and record every move."
+summary: B2B Google Ads run through the Google Ads MCP server in Cursor, as a weekly loop.
+seoTitle: "Google Ads MCP in Practice: B2B Search Ops from Cursor | Olga Neroda"
+seoDescription: "How we run B2B Google Ads through the Google Ads MCP server in Cursor: what the agent reads, what it changes, and where Editor imports fill the gaps."
 outcome: Weekly Search ops from Cursor, without living in the Ads UI.
 stack: [Cursor, Google Ads, Semrush, HubSpot, Google Tag Manager]
 categories: [Marketing, AI]
@@ -17,6 +17,8 @@ flow:
   - Approve and apply
   - Record in the Second Brain
 topics:
+  - Google Ads MCP
+  - Google Ads MCP server
   - Google Ads automation
   - Google Ads API
   - AI agents for paid media
@@ -28,7 +30,7 @@ topics:
 feedback: false
 order: 12
 lede:
-  - "Google Ads for our B2B Search work runs from Cursor. I ask for a review, Cursor pulls the live account, proposes the next moves with reasons, and applies what I approve. The Ads UI is for confirmation, not the place the work happens."
+  - "Google Ads has an MCP server, and our B2B Search work runs through it. Cursor connects to the account via the Google Ads MCP, so I ask for a review in plain English, the agent pulls the live account, proposes the next moves with reasons, and applies what I approve. The Ads UI is for confirmation, not the place the work happens."
   - "The same [Second Brain](/systems/second-brain/) campaign loop we use for [Meta](/systems/meta-ads-agent/) holds the brief, performance and learnings. Each review starts from the last one, so the account improves as a habit, not as a one-off rebuild."
 ---
 
@@ -39,7 +41,7 @@ lede:
 <dl class="facts">
 <div><dt>Role</dt><dd>AI Martech Manager. I set direction and approve spend. Cursor does the reading, drafting and most of the account work.</dd></div>
 <div><dt>Cadence</dt><dd>A repeating ops loop. Reviews run whenever we need them, with a weekly readout as the default rhythm.</dd></div>
-<div><dt>Surface</dt><dd>Cursor, connected to Google Ads through the ads MCP server. Editor imports cover writes the MCP cannot make yet.</dd></div>
+<div><dt>Surface</dt><dd>Cursor, connected to Google Ads through the Google Ads MCP server. Editor imports cover writes the MCP cannot make yet.</dd></div>
 <div><dt>Campaign type</dt><dd>B2B Search. Employer-intent keywords, shared negatives against jobseeker bleed, callback conversion as the goal.</dd></div>
 <div><dt>Guardrails</dt><dd>Read before write. Conflict checks on negatives. I approve anything that changes spend or goes live.</dd></div>
 <div><dt>Recorded in</dt><dd>One campaign folder in the Second Brain. Performance snapshots and learnings append. Nothing important lives only in chat.</dd></div>
@@ -50,7 +52,34 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">02</span><h2>What runs day to day</h2></div>
+<div class="sec-head"><span class="num">02</span><h2>What the Google Ads MCP can and can&rsquo;t do</h2></div>
+<div class="body">
+<p class="big">The MCP server covers most of the weekly work. Editor imports cover the rest.</p>
+<ol class="stack">
+<li><div>
+<h3>What it reads</h3>
+<p>Campaigns, keywords, search terms, devices, hours, assets and conversion actions, straight from the live account. That is enough to answer most &ldquo;why did spend land there?&rdquo; questions without opening the Ads UI.</p>
+</div></li>
+<li><div>
+<h3>What it changes</h3>
+<p>Negative keywords, bid and schedule adjustments, RSA copy and assets. Each one comes back as a proposal with a reason first, and whatever the API allows, Cursor applies once I approve it.</p>
+</div></li>
+<li><div>
+<h3>What it can&rsquo;t do yet</h3>
+<p>Some writes are not available through the MCP. For those, Cursor prepares a Google Ads Editor import instead, so the change is still drafted by the agent and reviewed before it goes in.</p>
+</div></li>
+<li><div>
+<h3>What it is not allowed to do</h3>
+<p>Budget, pacing and publishing stay with a person. That is a choice, not a limit of the MCP: the agent works inside the access I granted and never decides spend.</p>
+</div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap grid">
+<div class="sec-head"><span class="num">03</span><h2>What runs day to day</h2></div>
 <div class="body">
 <p class="big">The same five steps, every review.</p>
 <ol class="stack">
@@ -81,7 +110,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">03</span><h2>How it works</h2></div>
+<div class="sec-head"><span class="num">04</span><h2>How it works</h2></div>
 <div class="body">
 <figure>
 <p class="scroll-hint">Scroll to see the full diagram</p>
@@ -130,7 +159,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">04</span><h2>What Cursor executes</h2></div>
+<div class="sec-head"><span class="num">05</span><h2>What Cursor runs through the MCP each week</h2></div>
 <div class="body">
 <p class="big">The recurring work falls into a few jobs.</p>
 <ol class="stack">
@@ -161,7 +190,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">05</span><h2>What stayed human</h2></div>
+<div class="sec-head"><span class="num">06</span><h2>What stayed human</h2></div>
 <div class="body">
 <p class="big">Three decisions never left my hands.</p>
 <ol class="stack">
@@ -184,7 +213,7 @@ lede:
 
 <section>
 <div class="wrap grid">
-<div class="sec-head"><span class="num">06</span><h2>Where it stands</h2></div>
+<div class="sec-head"><span class="num">07</span><h2>Where it stands</h2></div>
 <div class="body">
 <div class="metrics">
 <div class="metric"><span class="fig">5</span><span class="cap">steps in the repeating ops loop, from ask to Second Brain record</span></div>
