@@ -40,7 +40,7 @@ lede:
 <div><dt>Role</dt><dd>AI Martech Manager. I set direction and approve spend. Cursor does the reading, drafting and most of the account work.</dd></div>
 <div><dt>Cadence</dt><dd>A repeating ops loop. Reviews run whenever we need them, with a weekly readout as the default rhythm.</dd></div>
 <div><dt>Surface</dt><dd>Cursor, connected to Google Ads through the ads MCP server. Editor imports cover writes the MCP cannot make yet.</dd></div>
-<div><dt>Campaign type</dt><dd>B2B hospitality Search. Employer-intent keywords, shared negatives against jobseeker bleed, callback conversion as the goal.</dd></div>
+<div><dt>Campaign type</dt><dd>B2B Search. Employer-intent keywords, shared negatives against jobseeker bleed, callback conversion as the goal.</dd></div>
 <div><dt>Guardrails</dt><dd>Read before write. Conflict checks on negatives. I approve anything that changes spend or goes live.</dd></div>
 <div><dt>Recorded in</dt><dd>One campaign folder in the Second Brain. Performance snapshots and learnings append. Nothing important lives only in chat.</dd></div>
 </dl>
@@ -136,7 +136,7 @@ lede:
 <ol class="stack">
 <li><div>
 <h3>Search-term hygiene</h3>
-<p>Cursor reads which queries spent money, flags jobseeker and wrong-intent matches, and proposes negatives after checking they will not block live keywords. That is the weekly job that keeps employer intent clean.</p>
+<p>Cursor reads which queries spent money, flags wrong-intent matches, and proposes negatives after checking they will not block live keywords. That is the weekly job that keeps employer intent clean.</p>
 </div></li>
 <li><div>
 <h3>Where and when spend lands</h3>
