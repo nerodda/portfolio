@@ -9,7 +9,7 @@ seoTitle: "Google Ads MCP in Practice: B2B Search Ops from Cursor | Olga Neroda"
 seoDescription: "How we run B2B Google Ads through the Google Ads MCP server in Cursor: what the agent reads, what it changes, and where Editor imports fill the gaps."
 outcome: Weekly Search ops from Cursor, without living in the Ads UI.
 stack: [Cursor, Google Ads, Semrush, HubSpot, Google Tag Manager]
-categories: [Marketing, AI]
+categories: [Marketing, AI, Paid Media]
 flow:
   - Ask in Cursor
   - Pull live Ads data

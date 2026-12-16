@@ -12,6 +12,8 @@ const isActive = (href: string) =>
       <span class="initial">NERODA</span>
     </a>
 
+    <p class="tagline">I build AI systems for revenue and marketing teams.</p>
+
     <button class="burger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="info-shell" aria-label="Toggle menu">
       <span class="burger-bar"></span>
       <span class="burger-bar"></span>
@@ -166,6 +168,19 @@ const isActive = (href: string) =>
     color: var(--text);
   }
 
+  /* The site's one-line positioning, on the wordmark's line so it stays in
+     view when the menu row collapses on scroll. */
+  .tagline {
+    margin: 0 0 0 auto;
+    max-width: 30em;
+    text-wrap: balance;
+    text-align: right;
+    font-size: var(--t-meta);
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+
   .utility {
     display: flex;
     flex-direction: column;
@@ -251,6 +266,19 @@ const isActive = (href: string) =>
   @media (max-width: 640px) {
     .utility {
       align-items: flex-start;
+    }
+
+    /* No room beside the wordmark and the burger: drop to its own line. */
+    .top-row {
+      flex-wrap: wrap;
+      row-gap: 12px;
+    }
+
+    .tagline {
+      order: 3;
+      flex-basis: 100%;
+      margin-left: 0;
+      text-align: left;
     }
 
     .burger {

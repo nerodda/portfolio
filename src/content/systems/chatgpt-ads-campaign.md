@@ -9,7 +9,7 @@ seoTitle: "How to Advertise on ChatGPT: A B2B Ads Case Study | Olga Neroda"
 seoDescription: "How to advertise on ChatGPT, from a live B2B campaign in OpenAI Ads Manager: context hints, conversion tracking, launch checks and what drove ROI."
 outcome: Stronger paid-media ROI by reaching B2B buyers directly inside ChatGPT.
 stack: [OpenAI, Cursor, Google Tag Manager, HubSpot, Semrush]
-categories: [Marketing, AI]
+categories: [Marketing, AI, Paid Media]
 flow:
   - Buyer asks ChatGPT
   - Context-hint match

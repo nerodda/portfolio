@@ -9,7 +9,7 @@ seoTitle: "Apple Search Ads on Autopilot with Claude Code | Olga Neroda"
 seoDescription: "How Claude Code set up, launched and optimized Apple Search Ads for an iOS game, from keyword research to weekly reviews tied to revenue."
 outcome: Setup, launch, analytics and weekly optimization, with no dashboard work.
 stack: [Claude Code, Apple Ads, Telegram]
-categories: [Marketing, AI]
+categories: [Marketing, AI, Paid Media]
 flow: [API access, Keyword plan, Campaign launch, Revenue-linked metrics, Weekly optimization]
 topics:
   - Apple Search Ads
