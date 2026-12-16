@@ -16,6 +16,7 @@ export const TOOL_LOGOS: Record<string, string> = {
   'Claude Code': '/logos/claude.png',
   'Anthropic API': '/logos/claude.png',
   Cursor: '/logos/cursor.png',
+  'Grok Build': '/logos/grok.svg',
   OpenAI: '/logos/openai.svg',
   'OpenAI API': '/logos/openai.svg',
   Snowflake: '/logos/snowflake.svg',
@@ -47,4 +48,5 @@ export const MONO_DARK_LOGOS = new Set([
   'Payload',
   'Apple Ads',
   'Vercel',
+  'Grok Build',
 ]);
