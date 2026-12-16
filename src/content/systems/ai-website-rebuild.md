@@ -8,7 +8,7 @@ summary: Rebuilt our B2B website with AI instead of WordPress or a standard CMS.
 seoTitle: "AI Website Redesign Without a CMS: B2B Case Study | Olga Neroda"
 seoDescription: "Why we rebuilt our B2B website with AI instead of WordPress or a standard CMS, cutting agency dependency and improving marketing ROI."
 outcome: Stronger marketing ROI from an in-house AI website rebuild with no CMS.
-stack: [Cursor, Vercel, TypeScript, HubSpot, Semrush, Google Tag Manager]
+stack: [Grok Build, Vercel, TypeScript, HubSpot, Semrush, Google Tag Manager]
 categories: [Marketing, AI]
 flow:
   - Legacy CMS bottleneck
@@ -63,7 +63,7 @@ lede:
 </div></li>
 <li><div>
 <h3>Early prototypes proved the economics</h3>
-<p>Before committing to a full website rebuild, we tested new landing pages and interactive calculators with AI prototyping tools. Seeing how quickly the team could ship and test live hypotheses made the case clear: owning the site in-house beat funding another slow agency CMS rebuild.</p>
+<p>Before committing to a full website rebuild, we tested new landing pages and interactive calculators with AI prototyping tools like Lovable and v0. Seeing how quickly the team could ship and test live hypotheses made the case clear: owning the site in-house beat funding another slow agency CMS rebuild.</p>
 </div></li>
 </ol>
 </div>
@@ -77,7 +77,7 @@ lede:
 <figure>
 <p class="scroll-hint">Scroll to see the full diagram</p>
 <div class="diagram pastel-b">
-<svg viewBox="0 0 1000 410" role="img" aria-label="Comparison between a legacy CMS plus agency workflow and an in-house AI website rebuild. The legacy path passes every campaign idea through an agency brief, WordPress templates and plugins, leading to slow updates and recurring retainers. The AI path moves straight from a campaign idea to in-house edits in Cursor and deployment on Vercel, delivering faster tests, cleaner SEO and tracking, and stronger marketing ROI.">
+<svg viewBox="0 0 1000 410" role="img" aria-label="Comparison between a legacy CMS plus agency workflow and an in-house AI website rebuild. The legacy path passes every campaign idea through an agency brief, WordPress templates and plugins, leading to slow updates and recurring retainers. The AI path moves straight from a campaign idea to in-house edits in Grok Build and deployment on Vercel, delivering faster tests, cleaner SEO and tracking, and stronger marketing ROI.">
 <defs>
 <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,0 L10,5 L0,10 z" fill="var(--line-strong)"/>
@@ -101,9 +101,9 @@ lede:
 <text class="t-sub" x="128" y="184">Every page or form fix depends on outside dev time.</text>
 <rect class="box" x="520" y="120" width="420" height="76" rx="2"/>
 <rect class="pill" x="544" y="144" width="28" height="28" rx="2"/>
-<image class="logo-mono" href="/logos/cursor.svg" x="548" y="148" width="20" height="20"><title>Cursor</title></image>
+<image class="logo-mono" href="/logos/grok.svg" x="548" y="148" width="20" height="20"><title>Grok Build</title></image>
 <text class="t-tiny" x="588" y="144">Workflow</text>
-<text class="t-title" x="588" y="166">Edit in Cursor, ship to Vercel</text>
+<text class="t-title" x="588" y="166">Edit in Grok Build, ship to Vercel</text>
 <text class="t-sub" x="588" y="184">Changes go from idea to preview to live in hours.</text>
 <path class="flow" d="M270,196 L270,226" marker-end="url(#ahw)"/>
 <path class="flow" d="M730,196 L730,226" marker-end="url(#ahw)"/>
@@ -127,11 +127,11 @@ lede:
 </div></li>
 <li><div>
 <h3>Safe website migration without risking domain authority</h3>
-<p>One domain served both B2B buyers and hundreds of worker-facing pages. Routing the new AI-built site onto the existing B2B path protected hard-won organic equity during migration, without forcing a risky all-or-nothing cutover across unrelated parts of the business.</p>
+<p>One domain served both B2B buyers and hundreds of worker-facing pages, stitched together from separate systems. We reverse-engineered that domain stitch first, mapping which system served each path and how requests were routed between them. Only then did we route the new AI-built site onto the existing B2B path, which protected hard-won organic equity during migration without forcing a risky all-or-nothing cutover across unrelated parts of the business.</p>
 </div></li>
 <li><div>
 <h3>Built once, reused for a second market</h3>
-<p>With a standard CMS, expanding into a second region usually means standing up and paying for another theme, another agency scope, and another maintenance bill. Because the entire site lives in a repository, spinning up the UK version meant branching the codebase and adapting copy, forms, and currency directly.</p>
+<p>With a standard CMS, expanding into a second region usually means standing up and paying for another theme, another agency scope, and another maintenance bill. Because the entire site lives in a repository, spinning up the <a href="https://indeedflex.co.uk/employers/">UK version</a> meant branching the codebase and adapting copy, forms, and currency directly.</p>
 </div></li>
 </ol>
 </div>
@@ -144,6 +144,7 @@ lede:
 <div class="body">
 <p class="big">The point was never complex engineering. It was removing handoffs.</p>
 <p>Designers, marketers, and product messaging owners worked against the same repository, reviewing live preview links before anything shipped. Lead forms, consent controls, and analytics connected directly into HubSpot and Google Tag Manager, without fighting CMS plugin conflicts.</p>
+<p>To keep that many hands aligned, we created <a href="/skills/">design skills</a>: reusable instructions the AI loads before it builds anything, encoding the design system, layout patterns, and the quality bar the designer set. Everyone on the team builds with the same skills, so a landing page a marketer ships holds the same standard as one the designer built.</p>
 <p>That simplicity is what made the site sustainable after launch. Updating positioning, launching a whitepaper, or preparing a paid landing page is now ordinary team work rather than an external project.</p>
 </div>
 </div>
@@ -156,7 +157,7 @@ lede:
 <p class="big">ROI improvements showed up in cost, speed, and what the site unlocked next.</p>
 <div class="metrics">
 <div class="metric"><span class="fig">ROI</span><span class="cap">stronger marketing ROI by replacing agency redesign retainers with in-house AI delivery</span></div>
-<div class="metric"><span class="fig">&lt; 2 mo</span><span class="cap">from kickoff to a full UK and US B2B website rebuild live in production</span></div>
+<div class="metric"><span class="fig">~2 mo</span><span class="cap">from kickoff to a full UK and US B2B website rebuild live in production</span></div>
 <div class="metric"><span class="fig">0 CMS</span><span class="cap">no WordPress plugins, template lock-in, or agency queue between brief and launch</span></div>
 <div class="metric"><span class="fig">2 markets</span><span class="cap">one codebase reused directly to adapt the site for a second region</span></div>
 </div>
