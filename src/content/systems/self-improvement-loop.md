@@ -40,8 +40,7 @@ lede:
 <div class="sec-head"><span class="num">01</span><h2>At a glance</h2></div>
 <div class="body">
 <dl class="facts">
-<div><dt>Role</dt><dd>AI Martech Manager. Owned the loop design, triage rules, LLM evaluation gates, and release governance.</dd></div>
-<div><dt>Window measured</dt><dd>17 to 29 November 2026, run against real sales-team complaints from daily production use of the <a href="/systems/second-brain/">Sales Second Brain</a>.</dd></div>
+<div><dt>Role</dt><dd>AI Martech Manager and <a href="https://www.linkedin.com/in/maksym-myna/">AI Engineer</a>. Owned the loop design, triage rules, LLM evaluation gates, and release governance.</dd></div>
 <div><dt>What it updates</dt><dd>Skill instructions, always-on layout rules, and automated page checks behind branded one-pagers and brochures.</dd></div>
 <div><dt>Guardrails</dt><dd>Triage before spend, reproduction required, regression checks on unseen briefs, and human sign-off before any stable release.</dd></div>
 <div><dt>ROI impact</dt><dd>Compounding quality improvements without permanent manual prompt babysitting, while stopping wasted spend on non-bugs and weak fixes.</dd></div>
@@ -127,7 +126,7 @@ lede:
 <div class="wrap grid">
 <div class="sec-head"><span class="num">04</span><h2>Twelve days in production</h2></div>
 <div class="body">
-<p class="big">Every number below comes straight from the loop&rsquo;s own decision records, 17 to 29 November.</p>
+<p class="big">Every number below comes straight from the loop&rsquo;s own decision records.</p>
 <div class="metrics">
 <div class="metric"><span class="fig">10</span><span class="cap">production defects fixed and kept on its own across real rep requests</span></div>
 <div class="metric"><span class="fig">11 / 30</span><span class="cap">findings in the latest cycle closed before any spend, each with a documented reason</span></div>
