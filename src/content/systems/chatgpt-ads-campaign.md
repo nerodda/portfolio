@@ -29,8 +29,8 @@ topics:
 feedback: false
 order: 11
 lede:
-  - "We launched a B2B ChatGPT ads campaign in OpenAI Ads Manager right alongside our newly rebuilt US employer website, placing our offer inside the AI conversations where buyers already evaluate solutions."
-  - "The goal was not to chase a novelty channel. Traditional B2B search is crowded, costly, and full of non-buyer clicks. Advertising in ChatGPT let us capture high-intent conversational demand early, judged strictly on qualified demo leads and ROI."
+  - "We launched a B2B ChatGPT ads campaign in OpenAI Ads Manager right alongside our [newly rebuilt employer website](/systems/ai-website-rebuild/), placing our offer inside the AI conversations where buyers already evaluate solutions."
+  - "The goal was to capture the right intent at the research stage, not to chase a novelty channel. Employers now research workforce options in ChatGPT before they ever reach a vendor, while traditional B2B search is crowded, costly, and full of non-buyer clicks. Showing up inside those research conversations put us in front of buyers while they were still weighing solutions, judged strictly on qualified demo leads and ROI."
 ---
 
 <section>
@@ -39,8 +39,8 @@ lede:
 <div class="body">
 <dl class="facts">
 <div><dt>Role</dt><dd>AI Martech Manager. Owned the channel strategy, conversational positioning in OpenAI Ads Manager, conversion measurement, and launch verification.</dd></div>
-<div><dt>Channel</dt><dd>ChatGPT ads via OpenAI Ads Manager, targeting US B2B buyers and sending traffic to our <a href="/systems/ai-website-rebuild/">AI-rebuilt B2B website</a>.</dd></div>
-<div><dt>Timeframe</dt><dd>December 2026. Launched immediately after the new US employer website went live.</dd></div>
+<div><dt>Channel</dt><dd>ChatGPT ads via OpenAI Ads Manager, targeting B2B buyers and sending traffic to our <a href="/systems/ai-website-rebuild/">AI-rebuilt B2B website</a>.</dd></div>
+<div><dt>Timeframe</dt><dd>Launched immediately after the new US employer website went live.</dd></div>
 <div><dt>Optimization goal</dt><dd>Qualified employer demo submissions, never raw impressions or vanity clicks.</dd></div>
 <div><dt>Results</dt><dd>Paid-media ROI improvements from early-channel economics, cleaner buyer intent, and lower reliance on saturated search auctions.</dd></div>
 </dl>
@@ -56,7 +56,7 @@ lede:
 <ol class="stack">
 <li><div>
 <h3>B2B research moved into chat</h3>
-<p>Operations, HR, and procurement leaders now ask ChatGPT how to handle labor spikes, compare staffing models, or consolidate multiple agencies. Spending exclusively on legacy search ads means arriving after the buyer has already framed their options.</p>
+<p>Decision makers now bring their pain points straight to ChatGPT. Spending exclusively on legacy search ads means arriving after the buyer has already framed their options.</p>
 </div></li>
 <li><div>
 <h3>Early-channel economics protect ROI</h3>
@@ -64,7 +64,7 @@ lede:
 </div></li>
 <li><div>
 <h3>Conversational intent beats blunt keywords</h3>
-<p>Short search keywords blur employers and jobseekers together, forcing teams to burn budget and constantly patch negative keyword lists. Ads in ChatGPT match against plain-language context hints describing who the offer helps and what problem it solves, which keeps spend focused on real employer conversations.</p>
+<p>Ads in ChatGPT match against plain-language context hints describing who the offer helps and what problem it solves, which keeps spend focused on real employer conversations.</p>
 </div></li>
 <li><div>
 <h3>The new website made the channel worth testing</h3>
