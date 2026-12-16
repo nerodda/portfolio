@@ -40,7 +40,7 @@ lede:
 <dl class="facts">
 <div><dt>Role</dt><dd>AI Martech Manager. Owned the channel strategy, conversational positioning in OpenAI Ads Manager, conversion measurement, and launch verification.</dd></div>
 <div><dt>Channel</dt><dd>ChatGPT ads via OpenAI Ads Manager, targeting B2B buyers and sending traffic to our <a href="/systems/ai-website-rebuild/">AI-rebuilt B2B website</a>.</dd></div>
-<div><dt>Timeframe</dt><dd>Launched immediately after the new US employer website went live.</dd></div>
+<div><dt>Timeframe</dt><dd>Launched immediately after the new employer website went live.</dd></div>
 <div><dt>Optimization goal</dt><dd>Qualified employer demo submissions, never raw impressions or vanity clicks.</dd></div>
 <div><dt>Results</dt><dd>Paid-media ROI improvements from early-channel economics, cleaner buyer intent, and lower reliance on saturated search auctions.</dd></div>
 </dl>
